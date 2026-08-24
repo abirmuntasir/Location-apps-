@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410058138755",
+    "project_id": "locationsir-803c1",
+    "storage_bucket": "locationsir-803c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410058138755:android:86c5328b26488a600427b6",
+        "android_client_info": {
+          "package_name": "com.example.locationsir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4LZdcUElE5E2XqP-OW_Mw4Am4XjgZzHI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

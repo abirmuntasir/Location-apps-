@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Orange Theme -->
+    <color name="primary_orange">#FF6D00</color>
+    <color name="primary_dark_orange">#E65100</color>
+    <color name="orange_light">#FFB74D</color>
+    <color name="orange_extra_light">#FFF3E0</color>
+
+    <!-- Background -->
+    <color name="background">#FFF8F5</color>
+    <color name="surface">#FFFFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFFFF</color>
+
+    <!-- Status -->
+    <color name="success">#2E7D32</color>
+    <color name="error">#D32F2F</color>
+
+    <!-- Divider / Border -->
+    <color name="divider">#FFE0D2</color>
+</resources>
